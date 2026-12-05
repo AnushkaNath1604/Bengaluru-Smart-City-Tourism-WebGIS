@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bengaluru Smart City and Tourism WebGIS dashboard with OpenStreetMap basemap and GIS data layers.">
+  <meta name="theme-color" content="#071525">
+  <title>Bengaluru Smart City &amp; Tourism WebGIS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">BLR</div>
+        <div class="brand-copy">
+          <h1>Bengaluru <span>Smart City</span></h1>
+          <p>TOURISM &amp; URBAN INTELLIGENCE WEBGIS</p>
+        </div>
+      </div>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#dashboard">Overview</a>
+        <a class="nav-link" href="#mapPanel">Map Explorer</a>
+        <a class="nav-link" href="#insightsPanel">Analytics</a>
+        <a class="nav-link" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Data credits</a>
+      </nav>
+      <div class="top-status">
+        <span class="status-dot"></span>
+        <span id="connectionStatus">Connecting data</span>
+      </div>
+    </header>
+
+    <main id="dashboard" class="dashboard">
+      <section class="kpi-grid" aria-label="Live data summary">
+        <article class="kpi-card kpi-hospital">
+          <div class="kpi-icon">✚</div>
+          <div><p>Hospitals</p><strong id="kpiHospitals">—</strong><small>Loaded features</small></div>
+        </article>
+        <article class="kpi-card kpi-school">
+          <div class="kpi-icon">▥</div>
+          <div><p>Schools &amp; Colleges</p><strong id="kpiEducation">—</strong><small>Loaded features</small></div>
+        </article>
+        <article class="kpi-card kpi-bus">
+          <div class="kpi-icon">▣</div>
+          <div><p>BMTC Bus Stops</p><strong id="kpiBusStops">—</strong><small>Loaded features</small></div>
+        </article>
+        <article class="kpi-card kpi-metro">
+          <div class="kpi-icon">▤</div>
+          <div><p>Metro Stations</p><strong id="kpiMetro">—</strong><small>Loaded features</small></div>
+        </article>
+        <article class="kpi-card kpi-tourism">
+          <div class="kpi-icon">⌖</div>
+          <div><p>Tourist Attractions</p><strong id="kpiTourism">—</strong><small>Loaded features</small></div>
+        </article>
+        <article class="kpi-card kpi-roads">
+          <div class="kpi-icon">╱</div>
+          <div><p>Road Segments</p><strong id="kpiRoads">—</strong><small>Clean road classes / full network</small></div>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <aside class="left-panel panel" aria-label="Layer explorer">
+          <div class="panel-heading">
+            <div><span class="heading-symbol">◈</span><h2>Layer Explorer</h2></div>
+            <button id="collapseLeft" class="icon-button" type="button" aria-label="Collapse layer explorer">‹</button>
+          </div>
+
+          <form id="searchForm" class="search-box" role="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="layerSearch" type="search" placeholder="Search loaded places or layers..." autocomplete="off">
+            <button type="submit" aria-label="Search">→</button>
+          </form>
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+
+          <section class="base-map-section">
+            <div class="section-label"><span>▧</span> BASEMAP</div>
+            <label class="radio-row"><input type="radio" name="basemap" value="osm" checked><span>OpenStreetMap Standard</span></label>
+            <p class="small-note">© OpenStreetMap contributors</p>
+          </section>
+
+          <div id="layerGroups" class="layer-groups">
+            <div class="loading-inline">Reading repository layer manifest…</div>
+          </div>
+
+          <div class="left-footer">
+            <button id="loadDefaults" class="secondary-button" type="button">Load key layers</button>
+            <p>Layers are loaded only when enabled to keep the map responsive.</p>
+          </div>
+        </aside>
+
+        <section id="mapPanel" class="map-panel panel" aria-label="Main map">
+          <div class="map-toolbar">
+            <div class="map-title-block">
+              <span class="live-pill"><i></i> LIVE MAP</span>
+              <h2>Bengaluru Urban Area</h2>
+              <p id="mapStatus">Waiting for city boundary layer</p>
+            </div>
+            <div class="map-actions">
+              <button id="fitMap" class="map-action" type="button" title="Zoom to Bengaluru">⌗ <span>Fit</span></button>
+              <button id="resetMap" class="map-action" type="button" title="Reset map view">↺ <span>Reset</span></button>
+              <button id="locateMe" class="map-action" type="button" title="Use my location">◎ <span>Locate</span></button>
+              <button id="fullscreenMap" class="map-action" type="button" title="Full screen map">⛶</button>
+            </div>
+          </div>
+          <div id="map" class="leaflet-map" role="application" aria-label="Interactive Bengaluru map"></div>
+          <div class="map-bottom-bar">
+            <span id="activeLayerCount">0 layers active</span>
+            <span id="mapScaleNote">WGS 84 · EPSG:4326 GeoJSON</span>
+          </div>
+        </section>
+
+        <aside id="insightsPanel" class="right-panel panel" aria-label="City insights and legend">
+          <div class="right-tabs" role="tablist" aria-label="Right panel tabs">
+            <button class="right-tab active" id="insightsTab" type="button" role="tab" aria-selected="true" data-tab="insights">▥ Insights</button>
+            <button class="right-tab" id="legendTab" type="button" role="tab" aria-selected="false" data-tab="legend">◈ Legend</button>
+          </div>
+
+          <div id="insightsContent" class="right-content tab-content active" role="tabpanel" aria-labelledby="insightsTab">
+            <div class="content-heading">
+              <div><h2>City Insights</h2><p>Calculated from loaded repository layers</p></div>
+              <span class="mini-live">LIVE</span>
+            </div>
+            <section class="chart-card">
+              <div class="chart-heading"><h3>Facilities by Category</h3><span>Feature count</span></div>
+              <div class="chart-wrap"><canvas id="facilityChart" aria-label="Facilities by category bar chart"></canvas></div>
+              <p class="chart-footnote">Only successfully loaded features are counted.</p>
+            </section>
+            <section class="chart-card">
+              <div class="chart-heading"><h3>Loaded Feature Mix</h3><span>By layer group</span></div>
+              <div class="chart-wrap chart-wrap-doughnut"><canvas id="mixChart" aria-label="Loaded features by category doughnut chart"></canvas></div>
+            </section>
+            <section class="chart-card stats-card">
+              <div class="chart-heading"><h3>Repository Data Status</h3><span>Manifest</span></div>
+              <div class="stat-line"><span>Vector layers available</span><strong id="statVectorLayers">—</strong></div>
+              <div class="stat-line"><span>GeoJSON files</span><strong id="statGeojsonFiles">—</strong></div>
+              <div class="stat-line"><span>Raster files</span><strong id="statRasterFiles">—</strong></div>
+              <div class="stat-line"><span>Loaded vector features</span><strong id="statLoadedFeatures">0</strong></div>
+            </section>
+            <div id="dataMessages" class="data-messages" aria-live="polite">
+              <span class="message-dot"></span> Initialising repository manifest…
+            </div>
+          </div>
+
+          <div id="legendContent" class="right-content tab-content" role="tabpanel" aria-labelledby="legendTab" hidden>
+            <div class="content-heading"><div><h2>Map Legend</h2><p>Symbology used by the active layers</p></div></div>
+            <div id="dynamicLegend" class="legend-list"></div>
+            <section class="chart-card raster-legend">
+              <h3>WorldPop raster</h3>
+              <div class="raster-gradient"></div>
+              <div class="gradient-labels"><span>Lower population</span><span>Higher population</span></div>
+              <p class="chart-footnote">Colour ramp is illustrative; raster values are read from the GeoTIFF.</p>
+            </section>
+            <section class="chart-card">
+              <h3>Basemap credit</h3>
+              <p class="small-note">© OpenStreetMap contributors. OpenStreetMap data is available under the Open Database License (ODbL).</p>
+              <a class="credit-link" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">View OSM copyright &amp; licence ↗</a>
+            </section>
+          </div>
+        </aside>
+      </section>
+
+      <footer class="app-footer">
+        <span>Bengaluru Smart City &amp; Tourism WebGIS</span>
+        <span>OpenStreetMap basemap · Project GIS datasets · Built with Leaflet</span>
+        <span><a href="https://github.com/AnushkaNath1604/Bengaluru-Smart-City-Tourism-WebGIS" target="_blank" rel="noopener">GitHub repository ↗</a></span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/georaster"></script>
+  <script src="https://unpkg.com/georaster-layer-for-leaflet@4.1.2/dist/georaster-layer-for-leaflet.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
