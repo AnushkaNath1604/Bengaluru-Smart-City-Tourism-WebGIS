@@ -1,0 +1,6 @@
+﻿"Dataset","Status","File_A","File_B"
+"BMTC_Itinerary_Enriched","DIFFERENT_CONTENT","09_SUPPORTING_TABLES\GDB_TABLES\BMTC_Itinerary_Enriched__4a539c08.csv","09_SUPPORTING_TABLES\BMTC_Itinerary_Enriched.csv"
+"BMTC_Itinerary_Stop_Sequence","DIFFERENT_CONTENT","09_SUPPORTING_TABLES\GDB_TABLES\BMTC_Itinerary_Stop_Sequence__240108a6.csv","09_SUPPORTING_TABLES\CSV\GTFS_BMTC\BMTC_Itinerary_Stop_Sequence.csv"
+"GTFS_stop_times","DIFFERENT_CONTENT","09_SUPPORTING_TABLES\GDB_TABLES\GTFS_stop_times__5969b331.csv","09_SUPPORTING_TABLES\CSV\GTFS_BMTC\GTFS_stop_times.csv"
+"BMTC_Bus_Routes","DIFFERENT_CONTENT","02_TRANSPORTATION\GEOJSON\BMTC_Bus_Routes__d301a125.geojson","02_TRANSPORTATION\GEOJSON\BMTC_Bus_R__52971227.geojson"
+"Road_Network_Clean_vs_Road_Netw1","DIFFERENT_CONTENT","02_TRANSPORTATION\GEOJSON\Road_Network_Clean__ad3dced3.geojson","02_TRANSPORTATION\GEOJSON\Road_Netw1__ece5ffaa.geojson"

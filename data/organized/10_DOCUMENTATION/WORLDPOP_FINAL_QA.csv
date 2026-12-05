@@ -1,0 +1,14 @@
+﻿Parameter,Value
+Source Raster,D:\2_month_project\OUTPUT_1\ind_pop_2025_clip.tif
+Boundary,D:\Bengaluru_Public_Transport_Accessibility_Dashboard\01_BOUNDARY\Bengaluru_City_Boundary\BENGALURU_U.shp
+Source CRS,WGS_1984_UTM_Zone_43N
+Projected Boundary CRS,WGS_1984_UTM_Zone_43N
+Spatial Overlap,True
+Output Raster,D:\Bengaluru_Traffic_WebGIS\webgis\w_g\WEBGIS_EXPORT\CLIPPED_WORLDPOP\GEOTIFF\WorldPop_2025_Bengaluru_Clipped.tif
+Output ZIP,D:\Bengaluru_Traffic_WebGIS\webgis\w_g\WEBGIS_EXPORT\CLIPPED_WORLDPOP\ZIP\WorldPop_2025_Bengaluru_Clipped.zip
+Output Width,578
+Output Height,663
+Output Cell Size,96.5411232091393
+Output Pixel Type,F32
+ZIP Integrity,PASSED
+Completion Time,2026-12-04 15:00:23

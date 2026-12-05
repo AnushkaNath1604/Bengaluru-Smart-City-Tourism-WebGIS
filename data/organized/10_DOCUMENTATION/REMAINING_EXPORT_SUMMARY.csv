@@ -1,0 +1,11 @@
+﻿Metric,Count
+Total Inventory Records,313
+Previously Exported Skipped,15
+Duplicate Inventory Paths,0
+Sidecar Files Skipped,69
+Non-Spatial Files Skipped,113
+Successful Vector,108
+Successful Raster,8
+Total Successful,116
+Total Skipped,197
+Total Failed,0

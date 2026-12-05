@@ -1,0 +1,1788 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-09-12T20:37:05Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/31231545",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Domlur Bus Station",
+        "name:kn": "ದೊಮ್ಮಲೂರು ಬಸ್ ನಿಲ್ದಾಣ",
+        "official_name": "Dr. BR Ambedkar Bus Terminal",
+        "public_transport": "station",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6387296,
+          12.9618019
+        ]
+      },
+      "id": "way/31231545"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/36885141",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "KR Market Bus Terminus",
+        "name:kn": "ಕೃಷ್ಣರಾಜೇಂದ್ರ ಮಾರುಕಟ್ಟೆ",
+        "public_transport": "station",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.577792,
+          12.9640735
+        ]
+      },
+      "id": "way/36885141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/37339217",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kalasipalyam Bus Stand",
+        "name:hi": "कलासिपाळयम बस स्टेन्ड",
+        "name:kn": "ಕಲಾಸಿಪಾಳ್ಯಮ್ ಬಸ್ ನಿಲ್ದಾಣ",
+        "name:ta": "கலாஸிபாள்யம் பேருந்து நிலையம்",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5771506,
+          12.9603969
+        ]
+      },
+      "id": "way/37339217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/54148031",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hampinagara Bus Station",
+        "name:en": "Hampinagara Bus Station",
+        "name:kn": "ಹಂಪಿನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5354787,
+          12.9589791
+        ]
+      },
+      "id": "way/54148031"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/122415848",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Koramangala TTMC",
+        "name:kn": "ಕೋರಮಂಗಲ",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.625052,
+          12.940967
+        ]
+      },
+      "id": "way/122415848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/130127246",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "designation": "BMTC",
+        "name": "Kadugodi Bus Station",
+        "name:kn": "ಕಾಡುಗೋಡಿ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7585103,
+          12.9957008
+        ]
+      },
+      "id": "way/130127246"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/130127247",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "Kadugodi Bus Station",
+        "name:kn": "ಕಾಡುಗೋಡಿ ಬಸ್ ನಿಲ್ದಾನ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7585204,
+          12.9956989
+        ]
+      },
+      "id": "way/130127247"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/131219780",
+        "amenity": "bus_station",
+        "landuse": "garages",
+        "name": "Jeevan Bhima Nagar Bus Depot",
+        "name:kn": "ಜೀವನಭೀಮ ನಗರ ಬಸ್ ಡೀಪೋ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6580829,
+          12.9657586
+        ]
+      },
+      "id": "way/131219780"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/137930290",
+        "alt_name": "Vijayanagar TTMC",
+        "amenity": "bus_station",
+        "check_date": "2024-01-10",
+        "name": "Vijayanagar Bus Stand",
+        "name:kn": "ವಿಜಯನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "network": "BMTC",
+        "official_name": "Rastrakavi Kuvempu Bus Stand",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.534673,
+          12.9654668
+        ]
+      },
+      "id": "way/137930290"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/141375009",
+        "addr:postcode": "560079",
+        "alt_name": "Sharadha Colony",
+        "amenity": "bus_station",
+        "designation": "Sharadha Colony",
+        "name": "Sharada Colony Bus Depot",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ ಬಸವೇಶ್ವರನಗರ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5336659,
+          12.9884247
+        ]
+      },
+      "id": "way/141375009"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/162258166",
+        "amenity": "bus_station",
+        "building": "roof",
+        "bus": "yes",
+        "name": "Atal Bihari Vajpayee Bus Stand",
+        "name:etymology:wikidata": "Q233289",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5891568,
+          12.9173272
+        ]
+      },
+      "id": "way/162258166"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/162332398",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Banashankari TTMC",
+        "name:kn": "ಬನಶಂಕರಿ ಟಿಟಿಎಮ್ಸಿ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5730036,
+          12.9177649
+        ]
+      },
+      "id": "way/162332398"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/173154283",
+        "amenity": "bus_station",
+        "building": "transportation",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5729498,
+          12.9175199
+        ]
+      },
+      "id": "way/173154283"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208748260",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Shivajinagar Bus Station",
+        "name:kn": "ಶಿವಾಜಿನಗರ ಬಸ್ ನಿಲ್ದಾನ",
+        "network": "BMTC",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6030764,
+          12.9832087
+        ]
+      },
+      "id": "way/208748260"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/231334326",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Shikaripalya",
+        "name:kn": "ಶಿಕಾರಿಪಾಳ್ಯ ಬಸ್ ನಿಲ್ದಾನ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6571821,
+          12.8359802
+        ]
+      },
+      "id": "way/231334326"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/239832511",
+        "alt_name": "Majestic Bus Station",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "int_name": "BMTC Bus Stand",
+        "name": "Kempegowda Bus Station",
+        "name:etymology:wikidata": "Q6387049",
+        "name:kn": "ಕೆಂಪೇಗೌಡ ಬಸ್ ನಿಲ್ದಾಣ",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "wheelchair": "no",
+        "wikidata": "Q15235446",
+        "wikimedia_commons": "Category:Kempegowda Bus Station",
+        "wikipedia": "en:Kempegowda Bus Station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.572425,
+          12.9781534
+        ]
+      },
+      "id": "way/239832511"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/243896056",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kuvempunagara Bus Station",
+        "name:kn": "ಕುವೆಂಪುನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6162448,
+          12.9156888
+        ]
+      },
+      "id": "way/243896056"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/259879354",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "name": "ISRO Layout Bus Stand",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.558449,
+          12.8994801
+        ]
+      },
+      "id": "way/259879354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/287724333",
+        "amenity": "bus_station",
+        "name": "Choudeshwari Bus Stand",
+        "name:kn": "ಚೌಡೇಶ್ವರಿ ಬಸ್‌ ನಿಲ್ದಾಣ (ಮತ್ತಿಕೆರೆ)",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5540115,
+          13.0328303
+        ]
+      },
+      "id": "way/287724333"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/314075857",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "highway": "platform",
+        "name": "Malleswaram 18th Cross",
+        "name:en": "Malleswaram 18th Cross",
+        "name:kn": "ಬಸ್ ನಿಲ್ತಾಣ, ಮಲ್ಲೇಶ್ವರಂ",
+        "network": "BMTC",
+        "operator": "BMTC",
+        "public_transport": "platform",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5688359,
+          13.0088483
+        ]
+      },
+      "id": "way/314075857"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/322488099",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "KSRTC Bus Terminal 3",
+        "name:kn": "ಕ ರಾ ರ ಸಾ ನಿ ಬಸ್ ನಿಲ್ದಾಣ ೩",
+        "operator": "KSRTC",
+        "public_transport": "station",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5716909,
+          12.975059
+        ]
+      },
+      "id": "way/322488099"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/323113360",
+        "amenity": "bus_station",
+        "name": "Chikkamaranahalli",
+        "name:kn": "ಚಿಕ್ಕಮಾರನಹಳ್ಳಿ ಬಸ್ ನಿಲ್ದಾನ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5664043,
+          13.0363195
+        ]
+      },
+      "id": "way/323113360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326201186",
+        "amenity": "bus_station",
+        "name": "Viveknagar Bus Station",
+        "name:kn": "ವಿವೇಕನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6226955,
+          12.9543449
+        ]
+      },
+      "id": "way/326201186"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326551177",
+        "amenity": "bus_station",
+        "name": "Basaveshwara Bus Station",
+        "name:kn": "ಬಸವೇಶ್ವರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "operator": "KSRTC",
+        "website": "https://www.ksrtc.in/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5256683,
+          13.0449062
+        ]
+      },
+      "id": "way/326551177"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342673830",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Basavanagar Bus Stand",
+        "name:kn": "ಬಸವನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6826461,
+          12.9668909
+        ]
+      },
+      "id": "way/342673830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/348114212",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "Hesaghatta Bus Terminal",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4794228,
+          13.1376313
+        ]
+      },
+      "id": "way/348114212"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/372031014",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "KSRTC Bus Terminal 1",
+        "name:etymology:wikidata": "Q6387049",
+        "name:kn": "ಕ ರಾ ರ ಸಾ ನಿ ಬಸ್ ನಿಲ್ದಾಣ ೧",
+        "name:ml": "കെംപെഗൗഡ കെഎസ്ആർടിസി ബസ് സ്റ്റേഷൻ",
+        "operator": "KSRTC",
+        "public_transport": "station",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5739308,
+          12.976757
+        ]
+      },
+      "id": "way/372031014"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/378405401",
+        "amenity": "bus_station",
+        "check_date": "2022-10-08",
+        "name": "Bannerghatta BMTC Bus Stand",
+        "name:kn": "ಬೆ.ಮ.ಸಾ.ಸಂಸ್ಥೆಯ ಬಸ್ ನಿಲ್ದಾಣ, ಬನ್ನೇರುಘಟ್ಟ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5776755,
+          12.8006961
+        ]
+      },
+      "id": "way/378405401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/393781676",
+        "alt_name": "Yeshwantpur Bus Station",
+        "amenity": "bus_station",
+        "name": "Yeshwanthapura TTMC",
+        "name:en": "Yeshwanthapura TTMC",
+        "name:kn": "ಯಶವಂತಪುರ ಬಸ್ ನಿಲ್ದಾನ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5565251,
+          13.0181038
+        ]
+      },
+      "id": "way/393781676"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/393785885",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hebbal Bus Station",
+        "name:kn": "ಹೆಬ್ಬಾಳ ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5920157,
+          13.0427883
+        ]
+      },
+      "id": "way/393785885"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/393785886",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "check_date": "2025-06-14",
+        "name": "Hebbal Bus Station",
+        "name:kn": "ಹೆಬ್ಬಾಳು ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5900176,
+          13.0425285
+        ]
+      },
+      "id": "way/393785886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/393790443",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kempegowda International Airport Bus Station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7080758,
+          13.1991426
+        ]
+      },
+      "id": "way/393790443"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/400455142",
+        "amenity": "bus_station",
+        "name": "Vidyaranyapura Bus Terminus",
+        "name:kn": "ವಿದ್ಯಾರಣ್ಯಪುರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5608039,
+          13.0835244
+        ]
+      },
+      "id": "way/400455142"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/401993921",
+        "amenity": "bus_station",
+        "name": "Neelasandra",
+        "name:kn": "ನೀಲಸಂದ್ರ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6141683,
+          12.9576275
+        ]
+      },
+      "id": "way/401993921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/412909365",
+        "amenity": "bus_station",
+        "name": "Yelahanka Satellite Town",
+        "name:kn": "ಯಲಹಂಕ ಉಪಗ್ರಹ ಪಟ್ಟಣ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5725276,
+          13.1057293
+        ]
+      },
+      "id": "way/412909365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/415124236",
+        "amenity": "bus_station",
+        "name": "Vignananagar Bus Station",
+        "name:kn": "ವಿಜ್ಞಾನನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6777335,
+          12.9726274
+        ]
+      },
+      "id": "way/415124236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/420181759",
+        "amenity": "bus_station",
+        "name": "Shri Vidhyanagara BMTC Bus station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾನ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5396549,
+          12.9341348
+        ]
+      },
+      "id": "way/420181759"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/420436334",
+        "amenity": "bus_station",
+        "name": "C V Raman Nagar Bus Stand",
+        "name:kn": "ಸಿ ವಿ ರಾಮನ್ ನಗರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "operator": "BMTC",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6640815,
+          12.9856425
+        ]
+      },
+      "id": "way/420436334"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/421956349",
+        "alt_name": "Yelahanka Bus Station",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Yelahanka Old Town",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5947807,
+          13.1009552
+        ]
+      },
+      "id": "way/421956349"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/437563235",
+        "alt_name": "Kengeri Transit and Traffic Management Center",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kengeri TTMC",
+        "name:kn": "ಕೆಂಗೇರಿ",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4870405,
+          12.9137066
+        ]
+      },
+      "id": "way/437563235"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/437848260",
+        "amenity": "bus_station",
+        "check_date": "2024-04-04",
+        "name": "Chandra Layout Bus Station",
+        "name:kn": "ಚಂದ್ರ ಬಡಾವಣೆ ಬಸ್ ನಿಲ್ದಾಣ",
+        "operator": "BMTC",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5268919,
+          12.9591632
+        ]
+      },
+      "id": "way/437848260"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/440327192",
+        "amenity": "bus_station",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "NES Office",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5914873,
+          13.0977
+        ]
+      },
+      "id": "way/440327192"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/446805877",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Chikkamaranahalli",
+        "name:kn": "ಚಿಕ್ಕಮಾರನಹಳ್ಳಿ",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5663481,
+          13.0362217
+        ]
+      },
+      "id": "node/446805877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/455958466",
+        "amenity": "bus_station",
+        "name": "Jambu Savari Dinne Bus Bay",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5814308,
+          12.8657411
+        ]
+      },
+      "id": "way/455958466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/471760581",
+        "amenity": "bus_station",
+        "name": "Uttarahalli Bus Station",
+        "name:kn": "ಉತ್ತರಹಳ್ಳಿ ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5432875,
+          12.9052725
+        ]
+      },
+      "id": "node/471760581"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/490824219",
+        "addr:city": "Bengaluru",
+        "addr:street": "Subbrama Chetty Road",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "internet_access": "no",
+        "name": "N. R. Colony Bus Station",
+        "name:kn": "ಎನ್.  ಆರ್.  ಕಾಲೋನಿ ಬಸ್ ನಿಲ್ದಾಣ",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.569026,
+          12.9380703
+        ]
+      },
+      "id": "way/490824219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/521144263",
+        "amenity": "bus_station",
+        "name": "Jalahalli Village",
+        "name:kn": "ಜಾಲಹಳ್ಳಿ",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.547996,
+          13.0452298
+        ]
+      },
+      "id": "node/521144263"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/687173199",
+        "amenity": "bus_station",
+        "name": "Kalyan Nagar BMTC Depot",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6383427,
+          13.0265644
+        ]
+      },
+      "id": "way/687173199"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/726174388",
+        "addr:street": "Hesaraghatta Main Road",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Mallasandra Bus Station",
+        "name:kn": "ಮಲ್ಲಸಂದ್ರ",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5076931,
+          13.059074
+        ]
+      },
+      "id": "way/726174388"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/752917438",
+        "addr:city": "Bengaluru",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "level": "3",
+        "name": "Jayanagar TTMC",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5843406,
+          12.9282487
+        ]
+      },
+      "id": "way/752917438"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/781766935",
+        "addr:city": "Kengeri Satellite Town",
+        "addr:postcode": "560060",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "Kengeri Uppanagara Bus Stand",
+        "name:kn": "ಕೆಂಗೇರಿ ಉಪನಗರ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4825373,
+          12.9162491
+        ]
+      },
+      "id": "way/781766935"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/954610622",
+        "amenity": "bus_station",
+        "building": "public",
+        "name": "Srinagar Bus Station",
+        "name:kn": "ಶ್ರೀನಗರ ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5546637,
+          12.9444378
+        ]
+      },
+      "id": "node/954610622"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1066726710",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "network": "BMTC",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "ref": "Silk Board TTMC",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6230925,
+          12.9181312
+        ]
+      },
+      "id": "way/1066726710"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1087699915",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7846277,
+          13.0702556
+        ]
+      },
+      "id": "way/1087699915"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1091003955",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "public_transport": "station",
+        "source": "microsoft/BuildingFootprints",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6726803,
+          12.8472785
+        ]
+      },
+      "id": "way/1091003955"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1127316235",
+        "amenity": "bus_station",
+        "name": "Huskuru Bus Stop",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7053037,
+          12.8616194
+        ]
+      },
+      "id": "way/1127316235"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1147692545",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "check_date": "2025-06-09",
+        "name": "Vydehi TTMC",
+        "name:kn": "ವೈದೇಹಿ",
+        "network": "BMTC",
+        "official_name": "Whitefield TTMC",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7265033,
+          12.9771653
+        ]
+      },
+      "id": "way/1147692545"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1212700499",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Bus Terminal 2, 2A",
+        "name:etymology:wikidata": "Q6387049",
+        "name:kn": "ಕ ರಾ ರ ಸಾ ನಿ ಬಸ್ ನಿಲ್ದಾಣ ೨",
+        "name:ml": "കെംപെഗൗഡ കെഎസ്ആർടിസി ബസ് സ്റ്റേഷൻ",
+        "official_name": "KSRTC Bus Terminal 2, 2A",
+        "operator": "KSRTC",
+        "public_transport": "station",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5719199,
+          12.9767181
+        ]
+      },
+      "id": "way/1212700499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1231838392",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Yelahanka New Town",
+        "name:kn": "ಯಲಹಂಕ ಹೊಸ ಪಟ್ಟಣ",
+        "network": "BMTC",
+        "operator": "BMTC",
+        "public_transport": "station",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5790346,
+          13.0956546
+        ]
+      },
+      "id": "way/1231838392"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1238821118",
+        "amenity": "bus_station",
+        "check_date": "2024-04-05",
+        "name": "KSRTC Mysore Road Satellite Bus Station",
+        "name:kn": "ಕ. ರಾ. ರ. ಸಾ. ನಿ. ಬಸ್ ನಿಲ್ದಾಣ, ಮೈಸೂರು ರಸ್ತೆ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5437227,
+          12.9532043
+        ]
+      },
+      "id": "way/1238821118"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1270568466",
+        "amenity": "bus_station",
+        "name": "Kumaraswamy Layout",
+        "name:kn": "ಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5617157,
+          12.9029352
+        ]
+      },
+      "id": "way/1270568466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271969090",
+        "amenity": "bus_station",
+        "name": "Nandini Layout",
+        "name:kn": "ನಂದಿನಿ ಲೇಔಟ್",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.535844,
+          13.0115825
+        ]
+      },
+      "id": "way/1271969090"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1329553372",
+        "amenity": "bus_station",
+        "landuse": "garages",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5217239,
+          12.9066937
+        ]
+      },
+      "id": "way/1329553372"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1346135040",
+        "amenity": "bus_station",
+        "name": "Infosys Bus Station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾನ",
+        "operator": "BMTC",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6632321,
+          12.8500623
+        ]
+      },
+      "id": "way/1346135040"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1419884037",
+        "amenity": "bus_station",
+        "name": "Bande Maramma",
+        "name:kn": "ಬಂದೆ ಮಾರಮ್ಮ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5160679,
+          12.9667865
+        ]
+      },
+      "id": "way/1419884037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1419894208",
+        "amenity": "bus_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5120864,
+          12.9634263
+        ]
+      },
+      "id": "way/1419894208"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1426810495",
+        "amenity": "bus_station",
+        "name": "Terminal 2",
+        "public_transport": "station",
+        "trolleybus": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6900146,
+          12.940802
+        ]
+      },
+      "id": "way/1426810495"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1428116573",
+        "amenity": "bus_station",
+        "name": "Mangammanapalya",
+        "name:kn": "ಮಂಗಮ್ಮನ ಪಾಳ್ಯ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6351607,
+          12.9070833
+        ]
+      },
+      "id": "node/1428116573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1428321423",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4807295,
+          12.967999
+        ]
+      },
+      "id": "way/1428321423"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1473053490",
+        "amenity": "bus_station",
+        "name": "BMTC",
+        "name:kn": "ಬಿಎಂಟಿಸಿ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5237031,
+          13.0367319
+        ]
+      },
+      "id": "node/1473053490"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1529386309",
+        "amenity": "bus_station",
+        "name": "Kuvempunagar 2nd Stage"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5413377,
+          13.0730486
+        ]
+      },
+      "id": "node/1529386309"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1548526921",
+        "amenity": "bus_station",
+        "name": "Ullala Satelite Town",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4751108,
+          12.9626735
+        ]
+      },
+      "id": "way/1548526921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1789736226",
+        "amenity": "bus_station",
+        "check_date": "2024-04-05",
+        "name": "Mysore Road Bus Station",
+        "name:kn": "ಮೈಸೂರು ರಸ್ತೆ ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5435706,
+          12.9534085
+        ]
+      },
+      "id": "node/1789736226"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1794171016",
+        "amenity": "bus_station",
+        "name": "Peenya 2nd Stage",
+        "name:kn": "ಪೀಣ್ಯ ೨ನೇ ಹಂತ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5069287,
+          13.0108586
+        ]
+      },
+      "id": "node/1794171016"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1809771508",
+        "amenity": "bus_station",
+        "name": "SRS Bus Station",
+        "operator": "SRS Travels",
+        "website": "https://www.srsbooking.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5760204,
+          12.9803795
+        ]
+      },
+      "id": "node/1809771508"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1809771510",
+        "amenity": "bus_station",
+        "name": "VRL Bus Station",
+        "operator": "VRL Travels",
+        "website": "https://www.vrlbus.in/vrl2013/booking_home_page.aspx"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5754733,
+          12.9803246
+        ]
+      },
+      "id": "node/1809771510"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2123629154",
+        "amenity": "bus_station",
+        "name": "Chikkalasandra Bus Stop",
+        "name:kn": "ಚಿಕ್ಕಲಸಂದ್ರ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.552159,
+          12.9151671
+        ]
+      },
+      "id": "node/2123629154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2126404931",
+        "amenity": "bus_station",
+        "name": "AGS Layout Bus Stand",
+        "public_transport": "station",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5371751,
+          12.9123803
+        ]
+      },
+      "id": "node/2126404931"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2281199651",
+        "amenity": "bus_station",
+        "name": "Arekere MICO Layout Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5940375,
+          12.8894502
+        ]
+      },
+      "id": "node/2281199651"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2394086882",
+        "amenity": "bus_station",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "name": "Malleswaram 18th Cross",
+        "name:en": "Malleswaram 18th Cross",
+        "name:kn": "ಮಲ್ಲೇಶ್ವರಂ ೧೮ನೇ ಅಡ್ಡ",
+        "network": "BMTC",
+        "operator": "BMTC",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5691769,
+          13.0098511
+        ]
+      },
+      "id": "node/2394086882"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2397431941",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Wipro EC Bus Stand",
+        "name:kn": "ವಿಪ್ರೋ ಇಸಿ ಬಸ್ ಸ್ಟಾಂಡ್",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6597223,
+          12.8389214
+        ]
+      },
+      "id": "node/2397431941"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3300149440",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "HSR Layout",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6380054,
+          12.9127356
+        ]
+      },
+      "id": "node/3300149440"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4130929491",
+        "addr:street": "vinayaka nagar",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Old Gudahalli",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5508936,
+          12.9609947
+        ]
+      },
+      "id": "node/4130929491"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4242256789",
+        "addr:postcode": "560064",
+        "addr:street": "Doddaballapur Road",
+        "amenity": "bus_station",
+        "name": "Bus Station Puttanahalli",
+        "name:kn": "ಪುಟ್ಟನಹಳ್ಳಿ ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5797494,
+          13.1110497
+        ]
+      },
+      "id": "node/4242256789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4417325592",
+        "amenity": "bus_station",
+        "name": "Munekolala bus stand",
+        "name:kn": "ಮುನೆಕೊಲ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7080762,
+          12.9486948
+        ]
+      },
+      "id": "node/4417325592"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5279552026",
+        "amenity": "bus_station",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "name": "Electronic City Wipro Main Gate",
+        "name:en": "Electronic City Wipro Main Gate",
+        "network": "Bus",
+        "operator": "BMTC",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6571688,
+          12.8359981
+        ]
+      },
+      "id": "node/5279552026"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5993281836",
+        "amenity": "bus_station",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "check_date": "2025-09-28",
+        "highway": "bus_stop",
+        "name": "Sarjapura Bus Stand",
+        "name:kn": "ಸರ್ಜಾಪುರ ಬಸ್ ನಿಲ್ದಾಣ",
+        "operator": "Bengaluru Metropolitan Transport Corporation",
+        "public_transport": "station",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7855737,
+          12.8613835
+        ]
+      },
+      "id": "node/5993281836"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9942510003",
+        "amenity": "bus_station",
+        "name": "KSRTC Pickup Point",
+        "website": "ksrtc.in"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5514003,
+          13.0220475
+        ]
+      },
+      "id": "node/9942510003"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12076711792",
+        "addr:city": "Bengaluru",
+        "addr:district": "Bengaluru",
+        "addr:postcode": "560068",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hosapalya Bus Stop",
+        "name:ta": "ஹோசாபால்யா பஸ் நிறுத்தம்",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6454852,
+          12.8972797
+        ]
+      },
+      "id": "node/12076711792"
+    }
+  ]
+}
